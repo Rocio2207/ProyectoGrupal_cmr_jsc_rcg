@@ -4,7 +4,7 @@ import org.alixar.daw2.veterinaria.entities.Veterinario;
 import org.springframework.data.jpa.domain.Specification;
 
 /**
- * Especificaciones (predicados dinámicos) de `Veterinario`. Cada método devuelve un único filtro;
+ * Especificaciones (predicados dinámicos) de `Veterinario`. Cada método devuelve un único filtro
  * si el filtro no aplica devuelve `cb.conjunction()` (siempre verdadero = «sin restricción») en vez de null,
  * así se pueden encadenar con `.and(...)` sin comprobar nada.
  */
